@@ -453,7 +453,7 @@
         }
       ],
       "fetched_at": "2026-11-09T13:37+08:00",
-      "error": "HTTPSConnectionPool(host='cs.ccu.edu.tw', port=443): Max retries exceeded with url: /p/403-1094-547-1.php?Lang=zh-tw (Caused by ConnectTimeoutError(<HTTPSConnection(host='cs.ccu.edu.tw', port=443) at ",
+      "error": null,
       "seen": [
         "https://cs.ccu.edu.tw/p/450-1094-97449,c0.php?Lang=zh-tw",
         "https://cs.ccu.edu.tw/p/406-1094-97302,r547.php?Lang=zh-tw",
