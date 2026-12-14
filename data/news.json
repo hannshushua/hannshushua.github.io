@@ -231,7 +231,7 @@
         }
       ],
       "fetched_at": "2026-12-14T15:37+08:00",
-      "error": "HTTPSConnectionPool(host='bmes.site.nthu.edu.tw', port=443): Max retries exceeded with url: /p/403-1360-11-1.php?Lang=zh-tw (Caused by NewConnectionError(\"HTTPSConnection(host='bmes.site.nthu.edu.tw',",
+      "error": null,
       "seen": [
         "https://bmes.site.nthu.edu.tw/p/406-1360-320817,r11.php?Lang=zh-tw",
         "https://bmes.site.nthu.edu.tw/p/406-1360-320793,r11.php?Lang=zh-tw",
