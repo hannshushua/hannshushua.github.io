@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T15:37+08:00",
+  "updated_at": "2026-12-14T16:37+08:00",
   "schools": [
     {
       "id": "ntu-bime",
@@ -479,6 +479,11 @@
       "list": "https://ece.nycu.edu.tw/latestevent/index.aspx?Parser=9,3,24",
       "items": [
         {
+          "title": "【獎學金公告】電機學院「施敏優秀博士生獎學金」,即日起至115.12.30(三)止受理申請!",
+          "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2602",
+          "date": "2026-12-14"
+        },
+        {
           "title": "115學年度國科會／教育部博士生獎學金分發結果",
           "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2598",
           "date": "2026-12-08"
@@ -512,16 +517,12 @@
           "title": "第70屆學術獎獲獎 - 王蒞君院長榮獲殊榮",
           "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2582",
           "date": "2026-11-06"
-        },
-        {
-          "title": "賀本院傑出校友潘健成董事長榮獲教育部第 5 屆「全球留臺傑出校友獎」 慷慨捐助本院教職員健檢專案",
-          "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2580",
-          "date": "2026-11-05"
         }
       ],
-      "fetched_at": "2026-12-12T00:07+08:00",
+      "fetched_at": "2026-12-14T16:37+08:00",
       "error": null,
       "seen": [
+        "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2602",
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2598",
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2597",
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2595",
