@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T15:37+08:00",
+  "updated_at": "2026-12-15T19:07+08:00",
   "schools": [
     {
       "id": "ntu-bime",
@@ -455,7 +455,7 @@
         }
       ],
       "fetched_at": "2026-12-14T15:07+08:00",
-      "error": null,
+      "error": "HTTPSConnectionPool(host='cs.ccu.edu.tw', port=443): Max retries exceeded with url: /p/403-1094-547-1.php?Lang=zh-tw (Caused by ConnectTimeoutError(<HTTPSConnection(host='cs.ccu.edu.tw', port=443) at ",
       "seen": [
         "https://cs.ccu.edu.tw/p/406-1094-98997,r547.php?Lang=zh-tw",
         "https://cs.ccu.edu.tw/p/450-1094-97449,c0.php?Lang=zh-tw",
@@ -478,6 +478,11 @@
       "home": "https://ece.nycu.edu.tw/",
       "list": "https://ece.nycu.edu.tw/latestevent/index.aspx?Parser=9,3,24",
       "items": [
+        {
+          "title": "【賀】本院學生榮獲本校 115 年度第 1 梯次「學生優良研究成果獎勵」核定結果",
+          "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2608",
+          "date": "2026-12-15"
+        },
         {
           "title": "中華民國台灣半導體產業協會2027「TSIA半導體獎：博士研究生」推薦名單",
           "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2606",
@@ -512,16 +517,12 @@
           "title": "116學年度【電機學院碩士班聯招】甄試招生第一次備取遞補錄取名單",
           "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2589",
           "date": "2026-11-19"
-        },
-        {
-          "title": "中國電機工程學會115年度會士 李大嵩教授",
-          "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2584",
-          "date": "2026-11-06"
         }
       ],
-      "fetched_at": "2026-12-15T15:37+08:00",
+      "fetched_at": "2026-12-15T19:07+08:00",
       "error": null,
       "seen": [
+        "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2608",
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2606",
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2602",
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2598",
