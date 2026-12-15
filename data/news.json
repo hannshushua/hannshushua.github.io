@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T16:37+08:00",
+  "updated_at": "2026-12-15T15:37+08:00",
   "schools": [
     {
       "id": "ntu-bime",
@@ -479,6 +479,11 @@
       "list": "https://ece.nycu.edu.tw/latestevent/index.aspx?Parser=9,3,24",
       "items": [
         {
+          "title": "中華民國台灣半導體產業協會2027「TSIA半導體獎：博士研究生」推薦名單",
+          "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2606",
+          "date": "2026-12-15"
+        },
+        {
           "title": "【獎學金公告】電機學院「施敏優秀博士生獎學金」,即日起至115.12.30(三)止受理申請!",
           "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2602",
           "date": "2026-12-14"
@@ -512,16 +517,12 @@
           "title": "中國電機工程學會115年度會士 李大嵩教授",
           "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2584",
           "date": "2026-11-06"
-        },
-        {
-          "title": "第70屆學術獎獲獎 - 王蒞君院長榮獲殊榮",
-          "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2582",
-          "date": "2026-11-06"
         }
       ],
-      "fetched_at": "2026-12-14T16:37+08:00",
+      "fetched_at": "2026-12-15T15:37+08:00",
       "error": null,
       "seen": [
+        "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2606",
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2602",
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2598",
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2597",
@@ -581,7 +582,7 @@
           "date": "2026-12-02"
         },
         {
-          "title": "國立陽明交通大學116學年度碩士班考試入學「資訊學院人工智慧與醫學計算研究所(人工智慧組)」招生公告及招生簡章【報名截止115/12/15下午5:00止】",
+          "title": "國立陽明交通大學116學年度碩士班考試入學「資訊學院人工智慧與醫學計算研究所(人工智慧組)」招生公告及招生簡章【報名截止115/12/15下午8:00止】",
           "url": "https://www.cs.nycu.edu.tw/announcements/detail/14483",
           "date": "2026-12-01"
         },
@@ -601,7 +602,7 @@
           "date": "2026-11-26"
         }
       ],
-      "fetched_at": "2026-12-11T15:37+08:00",
+      "fetched_at": "2026-12-15T15:37+08:00",
       "error": null,
       "seen": [
         "https://www.cs.nycu.edu.tw/announcements/detail/14525",
