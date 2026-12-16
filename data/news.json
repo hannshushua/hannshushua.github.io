@@ -388,7 +388,7 @@
         }
       ],
       "fetched_at": "2026-12-08T16:07+08:00",
-      "error": null,
+      "error": "403 Client Error: Forbidden for url: https://imst.nsysu.edu.tw/p/403-1333-11-1.php?Lang=zh-tw",
       "seen": [
         "https://imst.nsysu.edu.tw/p/406-1333-387588,r11.php?Lang=zh-tw",
         "https://imst.nsysu.edu.tw/p/406-1333-387536,r11.php?Lang=zh-tw",
