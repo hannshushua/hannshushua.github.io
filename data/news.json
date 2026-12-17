@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T18:07+08:00",
+  "updated_at": "2026-12-17T15:17+08:00",
   "schools": [
     {
       "id": "ntu-bime",
@@ -8,6 +8,11 @@
       "home": "https://www.bime.ntu.edu.tw/",
       "list": "https://www.bime.ntu.edu.tw/News_n_64602_sms_63988.html",
       "items": [
+        {
+          "title": "【榮譽紀事】恭賀周芯妤同學榮獲TERMIS-AP銀牌",
+          "url": "https://www.bime.ntu.edu.tw/News_Content_Create_1_n_64586_state_F5D336F102ACBC68_s_268442_sms_68437.html",
+          "date": "2026-12-17"
+        },
         {
           "title": "【榮譽紀事】115學年度第一學期研究所獎學金獲獎名單",
           "url": "https://www.bime.ntu.edu.tw/News_Content_Create_1_n_64586_state_F5D336F102ACBC68_s_268003_sms_68437.html",
@@ -42,16 +47,12 @@
           "title": "【獎學金公告】115學年度上學期研究所獎學金申請公告",
           "url": "https://www.bime.ntu.edu.tw/News_Content_Create_1_n_64588_state_F5D336F102ACBC68_s_266643_sms_63991.html",
           "date": "2026-10-07"
-        },
-        {
-          "title": "【徵才公告】國立臺灣大學生物機電工程學系教師徵才公告",
-          "url": "https://www.bime.ntu.edu.tw/News_Content_Create_1_n_64629_state_F5D336F102ACBC68_s_261173_sms_68438.html",
-          "date": "2026-10-06"
         }
       ],
-      "fetched_at": "2026-12-03T18:25+08:00",
+      "fetched_at": "2026-12-17T15:17+08:00",
       "error": null,
       "seen": [
+        "https://www.bime.ntu.edu.tw/News_Content_Create_1_n_64586_state_F5D336F102ACBC68_s_268442_sms_68437.html",
         "https://www.bime.ntu.edu.tw/News_Content_Create_1_n_64586_state_F5D336F102ACBC68_s_268003_sms_68437.html",
         "https://www.bime.ntu.edu.tw/News_Content_Create_1_n_64586_state_F5D336F102ACBC68_s_268001_sms_68437.html",
         "https://www.bime.ntu.edu.tw/News_Content_n_64602_s_267705.html",
