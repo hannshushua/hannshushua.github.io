@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T15:17+08:00",
+  "updated_at": "2026-12-18T19:49+08:00",
   "schools": [
     {
       "id": "ntu-bime",
@@ -415,6 +415,11 @@
       "list": "https://cs.ccu.edu.tw/p/403-1094-547-1.php?Lang=zh-tw",
       "items": [
         {
+          "title": "116學年度碩士班甄試備取情形一",
+          "url": "https://cs.ccu.edu.tw/p/406-1094-106662,r547.php?Lang=zh-tw",
+          "date": "2026-12-18"
+        },
+        {
           "title": "國立中正大學116學年度碩士班甄試錄取生報到公告",
           "url": "https://cs.ccu.edu.tw/p/406-1094-98997,r547.php?Lang=zh-tw",
           "date": "2026-12-14"
@@ -448,16 +453,12 @@
           "title": "115學年度博士班招生口試時間表.pdf",
           "url": "https://cs.ccu.edu.tw/p/450-1094-89331,c0.php?Lang=zh-tw",
           "date": "2026-05-06"
-        },
-        {
-          "title": "114-2資訊工程系轉所申請",
-          "url": "https://cs.ccu.edu.tw/p/406-1094-87218,r547.php?Lang=zh-tw",
-          "date": "2026-03-27"
         }
       ],
-      "fetched_at": "2026-12-14T15:07+08:00",
+      "fetched_at": "2026-12-18T19:49+08:00",
       "error": null,
       "seen": [
+        "https://cs.ccu.edu.tw/p/406-1094-106662,r547.php?Lang=zh-tw",
         "https://cs.ccu.edu.tw/p/406-1094-98997,r547.php?Lang=zh-tw",
         "https://cs.ccu.edu.tw/p/450-1094-97449,c0.php?Lang=zh-tw",
         "https://cs.ccu.edu.tw/p/406-1094-97302,r547.php?Lang=zh-tw",
@@ -565,6 +566,11 @@
       "list": "https://www.cs.nycu.edu.tw/announcements/graduate",
       "items": [
         {
+          "title": "116學年度陽明交通大學碩士班甄試入學 資訊工程學系各所組第10階段備取生名單及報到注意事項",
+          "url": "https://www.cs.nycu.edu.tw/announcements/detail/14539",
+          "date": "2026-12-18"
+        },
+        {
           "title": "116學年度陽明交通大學碩士班甄試入學 資訊工程學系各所組第9階段備取生名單及報到注意事項",
           "url": "https://www.cs.nycu.edu.tw/announcements/detail/14537",
           "date": "2026-12-16"
@@ -598,16 +604,12 @@
           "title": "【博士班】115學年度第1學期博士班資格考筆試及修課抵免申請公告[報名至115年12月15日(二)下午5:00止]",
           "url": "https://www.cs.nycu.edu.tw/announcements/detail/14482",
           "date": "2026-11-30"
-        },
-        {
-          "title": "116學年度陽明交通大學碩士班甄試入學 資訊工程學系各所組第4階段備取生名單及報到注意事項",
-          "url": "https://www.cs.nycu.edu.tw/announcements/detail/14478",
-          "date": "2026-11-27"
         }
       ],
-      "fetched_at": "2026-12-16T11:07+08:00",
+      "fetched_at": "2026-12-18T19:49+08:00",
       "error": null,
       "seen": [
+        "https://www.cs.nycu.edu.tw/announcements/detail/14539",
         "https://www.cs.nycu.edu.tw/announcements/detail/14537",
         "https://www.cs.nycu.edu.tw/announcements/detail/14525",
         "https://www.cs.nycu.edu.tw/announcements/detail/14516",
