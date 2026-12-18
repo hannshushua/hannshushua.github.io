@@ -522,7 +522,7 @@
         }
       ],
       "fetched_at": "2026-12-16T18:07+08:00",
-      "error": "HTTPSConnectionPool(host='ece.nycu.edu.tw', port=443): Max retries exceeded with url: /latestevent/index.aspx?Parser=9,3,24 (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote e",
+      "error": null,
       "seen": [
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2609",
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2608",
