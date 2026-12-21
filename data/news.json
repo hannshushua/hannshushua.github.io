@@ -118,7 +118,7 @@
         }
       ],
       "fetched_at": "2026-12-01T15:07+08:00",
-      "error": "HTTPSConnectionPool(host='ibe.nycu.edu.tw', port=443): Max retries exceeded with url: /ibe/ch/app/news/list?module=headnews&id=6262 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ibe.nycu.edu.t",
+      "error": null,
       "seen": [
         "https://ibe.nycu.edu.tw/ibe/ch/app/news/view?module=headnews&id=6262&serno=172beb40-e492-4030-a608-4bfabdaf070e",
         "https://ibe.nycu.edu.tw/ibe/ch/app/news/view?module=headnews&id=6262&serno=c1f651ea-095d-4be2-a563-d0c3e8ee4169",
@@ -173,7 +173,7 @@
         }
       ],
       "fetched_at": "2026-10-22T19:37+08:00",
-      "error": "HTTPSConnectionPool(host='nycubme.nycu.edu.tw', port=443): Max retries exceeded with url: /archives/category/uncategorized (Caused by ConnectTimeoutError(<HTTPSConnection(host='nycubme.nycu.edu.tw', p",
+      "error": null,
       "seen": [
         "https://nycubme.nycu.edu.tw/archives/5135",
         "https://nycubme.nycu.edu.tw/archives/5128",
@@ -456,7 +456,7 @@
         }
       ],
       "fetched_at": "2026-12-18T19:49+08:00",
-      "error": "HTTPSConnectionPool(host='cs.ccu.edu.tw', port=443): Max retries exceeded with url: /p/403-1094-547-1.php?Lang=zh-tw (Caused by ConnectTimeoutError(<HTTPSConnection(host='cs.ccu.edu.tw', port=443) at ",
+      "error": null,
       "seen": [
         "https://cs.ccu.edu.tw/p/406-1094-106662,r547.php?Lang=zh-tw",
         "https://cs.ccu.edu.tw/p/406-1094-98997,r547.php?Lang=zh-tw",
@@ -522,7 +522,7 @@
         }
       ],
       "fetched_at": "2026-12-16T18:07+08:00",
-      "error": "HTTPSConnectionPool(host='ece.nycu.edu.tw', port=443): Max retries exceeded with url: /latestevent/index.aspx?Parser=9,3,24 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ece.nycu.edu.tw', port",
+      "error": null,
       "seen": [
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2609",
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2608",
@@ -607,7 +607,7 @@
         }
       ],
       "fetched_at": "2026-12-18T19:49+08:00",
-      "error": "HTTPSConnectionPool(host='www.cs.nycu.edu.tw', port=443): Max retries exceeded with url: /announcements/graduate (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cs.nycu.edu.tw', port=443) at",
+      "error": null,
       "seen": [
         "https://www.cs.nycu.edu.tw/announcements/detail/14539",
         "https://www.cs.nycu.edu.tw/announcements/detail/14537",
