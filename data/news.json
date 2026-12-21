@@ -389,7 +389,7 @@
         }
       ],
       "fetched_at": "2026-12-08T16:07+08:00",
-      "error": null,
+      "error": "HTTPSConnectionPool(host='imst.nsysu.edu.tw', port=443): Max retries exceeded with url: /p/403-1333-11-1.php?Lang=zh-tw (Caused by NewConnectionError(\"HTTPSConnection(host='imst.nsysu.edu.tw', port=44",
       "seen": [
         "https://imst.nsysu.edu.tw/p/406-1333-387588,r11.php?Lang=zh-tw",
         "https://imst.nsysu.edu.tw/p/406-1333-387536,r11.php?Lang=zh-tw",
