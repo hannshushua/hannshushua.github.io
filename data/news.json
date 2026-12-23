@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T14:37+08:00",
+  "updated_at": "2026-12-23T15:07+08:00",
   "schools": [
     {
       "id": "ntu-bime",
@@ -77,6 +77,11 @@
       "list": "https://ibe.nycu.edu.tw/ibe/ch/app/news/list?module=headnews&id=6262",
       "items": [
         {
+          "title": "115B舊生註冊須知",
+          "url": "https://ibe.nycu.edu.tw/ibe/ch/app/news/view?module=headnews&id=6262&serno=d0ae8f7d-85e8-4350-94db-9eefc97a8bdf",
+          "date": "2026-12-23"
+        },
+        {
           "title": "116學年度考試簡章出爐~報名115年12月8日至12月15日下午5:00止",
           "url": "https://ibe.nycu.edu.tw/ibe/ch/app/news/view?module=headnews&id=6262&serno=172beb40-e492-4030-a608-4bfabdaf070e",
           "date": "2026-12-01"
@@ -110,16 +115,12 @@
           "title": "116學年度博士班甄試簡章出爐~報名至115年10月7日下午5:00止",
           "url": "https://ibe.nycu.edu.tw/ibe/ch/app/news/view?module=headnews&id=6262&serno=e7f9bf23-093b-40ed-91a8-119562f5f6de",
           "date": "2026-09-30"
-        },
-        {
-          "title": "116學年度甄試簡章出爐~報名至115年10月7日下午5:00止",
-          "url": "https://ibe.nycu.edu.tw/ibe/ch/app/news/view?module=headnews&id=6262&serno=d0f63100-c74d-4762-90b7-fbf2f5ff7fe5",
-          "date": "2026-09-10"
         }
       ],
-      "fetched_at": "2026-12-01T15:07+08:00",
+      "fetched_at": "2026-12-23T15:07+08:00",
       "error": null,
       "seen": [
+        "https://ibe.nycu.edu.tw/ibe/ch/app/news/view?module=headnews&id=6262&serno=d0ae8f7d-85e8-4350-94db-9eefc97a8bdf",
         "https://ibe.nycu.edu.tw/ibe/ch/app/news/view?module=headnews&id=6262&serno=172beb40-e492-4030-a608-4bfabdaf070e",
         "https://ibe.nycu.edu.tw/ibe/ch/app/news/view?module=headnews&id=6262&serno=c1f651ea-095d-4be2-a563-d0c3e8ee4169",
         "https://ibe.nycu.edu.tw/ibe/ch/app/news/view?module=headnews&id=6262&serno=7011bee2-0c29-4853-b668-d00def68b27d",
