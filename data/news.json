@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:07+08:00",
+  "updated_at": "2026-12-23T17:07+08:00",
   "schools": [
     {
       "id": "ntu-bime",
@@ -417,6 +417,11 @@
       "list": "https://cs.ccu.edu.tw/p/403-1094-547-1.php?Lang=zh-tw",
       "items": [
         {
+          "title": "116學年度碩士班甄試備取情形二",
+          "url": "https://cs.ccu.edu.tw/p/406-1094-106799,r547.php?Lang=zh-tw",
+          "date": "2026-12-23"
+        },
+        {
           "title": "116學年度碩士班甄試備取情形一",
           "url": "https://cs.ccu.edu.tw/p/406-1094-106662,r547.php?Lang=zh-tw",
           "date": "2026-12-18"
@@ -450,16 +455,12 @@
           "title": "台灣美光目前正在招募應屆畢業生及畢業兩年內的校友加入美光",
           "url": "https://cs.ccu.edu.tw/p/406-1094-94806,r547.php?Lang=zh-tw",
           "date": "2026-09-14"
-        },
-        {
-          "title": "115學年度博士班招生口試時間表.pdf",
-          "url": "https://cs.ccu.edu.tw/p/450-1094-89331,c0.php?Lang=zh-tw",
-          "date": "2026-05-06"
         }
       ],
-      "fetched_at": "2026-12-18T19:49+08:00",
+      "fetched_at": "2026-12-23T17:07+08:00",
       "error": null,
       "seen": [
+        "https://cs.ccu.edu.tw/p/406-1094-106799,r547.php?Lang=zh-tw",
         "https://cs.ccu.edu.tw/p/406-1094-106662,r547.php?Lang=zh-tw",
         "https://cs.ccu.edu.tw/p/406-1094-98997,r547.php?Lang=zh-tw",
         "https://cs.ccu.edu.tw/p/450-1094-97449,c0.php?Lang=zh-tw",
