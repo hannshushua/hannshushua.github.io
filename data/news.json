@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T10:37+08:00",
+  "updated_at": "2026-12-23T14:37+08:00",
   "schools": [
     {
       "id": "ntu-bime",
@@ -191,6 +191,11 @@
       "list": "https://bmes.site.nthu.edu.tw/p/403-1360-11-1.php?Lang=zh-tw",
       "items": [
         {
+          "title": "賀！本系王廷瑋教授指導碩士生吳若茵榮獲2026年「科林(Lam)研發傑出科技獎學金」",
+          "url": "https://bmes.site.nthu.edu.tw/p/406-1360-321482,r11.php?Lang=zh-tw",
+          "date": null
+        },
+        {
           "title": "【徵才】國立清華大學生醫工程與環境科學系徵聘專任教師，收件自即日起至116年1月14日止",
           "url": "https://bmes.site.nthu.edu.tw/p/406-1360-320817,r11.php?Lang=zh-tw",
           "date": null
@@ -221,19 +226,15 @@
           "date": null
         },
         {
-          "title": "【春節實驗室清運】2026年春節前清運提醒及復運時間公告(115.12.01公告)",
-          "url": "https://bmes.site.nthu.edu.tw/p/406-1360-319720,r11.php?Lang=zh-tw",
-          "date": null
-        },
-        {
           "title": "【招生】116學年入學碩士班「醫環系研究生聯合實驗室說明會」影片連結｜115.11.23公告",
           "url": "https://bmes.site.nthu.edu.tw/p/406-1360-318815,r11.php?Lang=zh-tw",
           "date": null
         }
       ],
-      "fetched_at": "2026-12-14T15:37+08:00",
+      "fetched_at": "2026-12-23T14:37+08:00",
       "error": null,
       "seen": [
+        "https://bmes.site.nthu.edu.tw/p/406-1360-321482,r11.php?Lang=zh-tw",
         "https://bmes.site.nthu.edu.tw/p/406-1360-320817,r11.php?Lang=zh-tw",
         "https://bmes.site.nthu.edu.tw/p/406-1360-320793,r11.php?Lang=zh-tw",
         "https://bmes.site.nthu.edu.tw/p/406-1360-320590,r11.php?Lang=zh-tw",
