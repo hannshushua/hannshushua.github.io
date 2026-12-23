@@ -118,7 +118,7 @@
         }
       ],
       "fetched_at": "2026-12-23T15:07+08:00",
-      "error": null,
+      "error": "HTTPSConnectionPool(host='ibe.nycu.edu.tw', port=443): Max retries exceeded with url: /ibe/ch/app/news/list?module=headnews&id=6262 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ibe.nycu.edu.t",
       "seen": [
         "https://ibe.nycu.edu.tw/ibe/ch/app/news/view?module=headnews&id=6262&serno=d0ae8f7d-85e8-4350-94db-9eefc97a8bdf",
         "https://ibe.nycu.edu.tw/ibe/ch/app/news/view?module=headnews&id=6262&serno=172beb40-e492-4030-a608-4bfabdaf070e",
@@ -174,7 +174,7 @@
         }
       ],
       "fetched_at": "2026-10-22T19:37+08:00",
-      "error": null,
+      "error": "HTTPSConnectionPool(host='nycubme.nycu.edu.tw', port=443): Max retries exceeded with url: /archives/category/uncategorized (Caused by ConnectTimeoutError(<HTTPSConnection(host='nycubme.nycu.edu.tw', p",
       "seen": [
         "https://nycubme.nycu.edu.tw/archives/5135",
         "https://nycubme.nycu.edu.tw/archives/5128",
@@ -525,7 +525,7 @@
         }
       ],
       "fetched_at": "2026-12-16T18:07+08:00",
-      "error": null,
+      "error": "HTTPSConnectionPool(host='ece.nycu.edu.tw', port=443): Max retries exceeded with url: /latestevent/index.aspx?Parser=9,3,24 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ece.nycu.edu.tw', port",
       "seen": [
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2609",
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2608",
@@ -610,7 +610,7 @@
         }
       ],
       "fetched_at": "2026-12-23T10:37+08:00",
-      "error": null,
+      "error": "HTTPSConnectionPool(host='www.cs.nycu.edu.tw', port=443): Max retries exceeded with url: /announcements/graduate (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cs.nycu.edu.tw', port=443) at",
       "seen": [
         "https://www.cs.nycu.edu.tw/announcements/detail/14552",
         "https://www.cs.nycu.edu.tw/announcements/detail/14539",
