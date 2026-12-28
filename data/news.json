@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:07+08:00",
+  "updated_at": "2026-12-28T16:37+08:00",
   "schools": [
     {
       "id": "ntu-bime",
@@ -193,7 +193,7 @@
       "list": "https://bmes.site.nthu.edu.tw/p/403-1360-11-1.php?Lang=zh-tw",
       "items": [
         {
-          "title": "【環安衛】嚴禁於系館內騎行滑板車、電輔車及公共區域充電",
+          "title": "【環安衛】嚴禁於系館內騎行腳踏車、滑板車(含電動滑板車)、電輔車及公共區域充電",
           "url": "https://bmes.site.nthu.edu.tw/p/406-1360-321624,r11.php?Lang=zh-tw",
           "date": null
         },
@@ -233,7 +233,7 @@
           "date": null
         }
       ],
-      "fetched_at": "2026-12-28T16:07+08:00",
+      "fetched_at": "2026-12-28T16:37+08:00",
       "error": null,
       "seen": [
         "https://bmes.site.nthu.edu.tw/p/406-1360-321624,r11.php?Lang=zh-tw",
@@ -461,7 +461,7 @@
         }
       ],
       "fetched_at": "2026-12-23T17:07+08:00",
-      "error": null,
+      "error": "HTTPSConnectionPool(host='cs.ccu.edu.tw', port=443): Max retries exceeded with url: /p/403-1094-547-1.php?Lang=zh-tw (Caused by ConnectTimeoutError(<HTTPSConnection(host='cs.ccu.edu.tw', port=443) at ",
       "seen": [
         "https://cs.ccu.edu.tw/p/406-1094-106799,r547.php?Lang=zh-tw",
         "https://cs.ccu.edu.tw/p/406-1094-106662,r547.php?Lang=zh-tw",
