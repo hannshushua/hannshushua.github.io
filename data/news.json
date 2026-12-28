@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:37+08:00",
+  "updated_at": "2026-12-28T16:07+08:00",
   "schools": [
     {
       "id": "ntu-bime",
@@ -193,6 +193,11 @@
       "list": "https://bmes.site.nthu.edu.tw/p/403-1360-11-1.php?Lang=zh-tw",
       "items": [
         {
+          "title": "【環安衛】嚴禁於系館內騎行滑板車、電輔車及公共區域充電",
+          "url": "https://bmes.site.nthu.edu.tw/p/406-1360-321624,r11.php?Lang=zh-tw",
+          "date": null
+        },
+        {
           "title": "【獎學金公告】2028年日本岡崎嘉平太國際獎學財團獎學金（系收件至 116/1/11）",
           "url": "https://bmes.site.nthu.edu.tw/p/406-1360-321507,r11.php?Lang=zh-tw",
           "date": null
@@ -223,19 +228,15 @@
           "date": null
         },
         {
-          "title": "賀！本系胡尚秀特聘教授榮獲2026年「第六屆吳火獅醫學獎」",
-          "url": "https://bmes.site.nthu.edu.tw/p/406-1360-320288,r11.php?Lang=zh-tw",
-          "date": null
-        },
-        {
           "title": "【招生】116學年入學碩士班「醫環系研究生聯合實驗室說明會」影片連結｜115.11.23公告",
           "url": "https://bmes.site.nthu.edu.tw/p/406-1360-318815,r11.php?Lang=zh-tw",
           "date": null
         }
       ],
-      "fetched_at": "2026-12-24T22:37+08:00",
+      "fetched_at": "2026-12-28T16:07+08:00",
       "error": null,
       "seen": [
+        "https://bmes.site.nthu.edu.tw/p/406-1360-321624,r11.php?Lang=zh-tw",
         "https://bmes.site.nthu.edu.tw/p/406-1360-321507,r11.php?Lang=zh-tw",
         "https://bmes.site.nthu.edu.tw/p/406-1360-321482,r11.php?Lang=zh-tw",
         "https://bmes.site.nthu.edu.tw/p/406-1360-320817,r11.php?Lang=zh-tw",
