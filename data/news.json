@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T22:37+08:00",
+  "updated_at": "2026-12-28T11:04+08:00",
   "schools": [
     {
       "id": "ntu-bime",
@@ -77,6 +77,11 @@
       "list": "https://ibe.nycu.edu.tw/ibe/ch/app/news/list?module=headnews&id=6262",
       "items": [
         {
+          "title": "國立陽明交通大學電機工程學系 誠徵系主任公告",
+          "url": "https://ibe.nycu.edu.tw/ibe/ch/app/news/view?module=headnews&id=6262&serno=352bc95f-0f5a-44bb-9e1a-61424517cad8",
+          "date": "2026-12-28"
+        },
+        {
           "title": "115B舊生註冊須知",
           "url": "https://ibe.nycu.edu.tw/ibe/ch/app/news/view?module=headnews&id=6262&serno=d0ae8f7d-85e8-4350-94db-9eefc97a8bdf",
           "date": "2026-12-23"
@@ -110,16 +115,12 @@
           "title": "116學年度醫電所碩士班甄試入學初試合格名單及注意事項",
           "url": "https://ibe.nycu.edu.tw/ibe/ch/app/news/view?module=headnews&id=6262&serno=73e359e1-ebf6-4436-82de-a02f7aa0b4b4",
           "date": "2026-10-20"
-        },
-        {
-          "title": "116學年度博士班甄試簡章出爐~報名至115年10月7日下午5:00止",
-          "url": "https://ibe.nycu.edu.tw/ibe/ch/app/news/view?module=headnews&id=6262&serno=e7f9bf23-093b-40ed-91a8-119562f5f6de",
-          "date": "2026-09-30"
         }
       ],
-      "fetched_at": "2026-12-23T15:07+08:00",
+      "fetched_at": "2026-12-28T11:04+08:00",
       "error": null,
       "seen": [
+        "https://ibe.nycu.edu.tw/ibe/ch/app/news/view?module=headnews&id=6262&serno=352bc95f-0f5a-44bb-9e1a-61424517cad8",
         "https://ibe.nycu.edu.tw/ibe/ch/app/news/view?module=headnews&id=6262&serno=d0ae8f7d-85e8-4350-94db-9eefc97a8bdf",
         "https://ibe.nycu.edu.tw/ibe/ch/app/news/view?module=headnews&id=6262&serno=172beb40-e492-4030-a608-4bfabdaf070e",
         "https://ibe.nycu.edu.tw/ibe/ch/app/news/view?module=headnews&id=6262&serno=c1f651ea-095d-4be2-a563-d0c3e8ee4169",
