@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:37+08:00",
+  "updated_at": "2026-12-29T23:07+08:00",
   "schools": [
     {
       "id": "ntu-bime",
@@ -193,7 +193,7 @@
       "list": "https://bmes.site.nthu.edu.tw/p/403-1360-11-1.php?Lang=zh-tw",
       "items": [
         {
-          "title": "【環安衛】嚴禁於系館內騎行腳踏車、滑板車(含電動滑板車)、電輔車及公共區域充電",
+          "title": "【環安衛】嚴禁館舍內騎行腳踏車、滑板車(含電動滑板車)及電動輔助自行車，並請遵守公共空間停放及用電安全規定。",
           "url": "https://bmes.site.nthu.edu.tw/p/406-1360-321624,r11.php?Lang=zh-tw",
           "date": null
         },
@@ -233,7 +233,7 @@
           "date": null
         }
       ],
-      "fetched_at": "2026-12-28T16:37+08:00",
+      "fetched_at": "2026-12-29T23:07+08:00",
       "error": null,
       "seen": [
         "https://bmes.site.nthu.edu.tw/p/406-1360-321624,r11.php?Lang=zh-tw",
@@ -287,6 +287,11 @@
       "list": "https://www.imi.ncku.edu.tw/zh-hant/news/",
       "items": [
         {
+          "title": "116學年度醫資所_人工智慧學程碩士班考試第一階段審查結果(成績特優免面試&面試名單)",
+          "url": "https://www.imi.ncku.edu.tw/zh-hant/news/393",
+          "date": "2026-12-29"
+        },
+        {
           "title": "116學年度資訊系所(含資訊所、醫資所、人工智慧學程)碩士甄試新生報到事宜(含正備取)",
           "url": "https://www.imi.ncku.edu.tw/zh-hant/news/392",
           "date": "2026-11-19"
@@ -312,11 +317,6 @@
           "date": "2026-10-27"
         },
         {
-          "title": "(推甄務必填寫)成大資訊系/醫資所/人工智慧學程 116學年度 碩士 推甄考生資料登錄系統",
-          "url": "https://www.imi.ncku.edu.tw/zh-hant/news/387",
-          "date": "2026-09-09"
-        },
-        {
           "title": "115學年度醫學資訊研究所新生須知",
           "url": "https://www.imi.ncku.edu.tw/zh-hant/news/386",
           "date": "2026-09-02"
@@ -327,9 +327,10 @@
           "date": "2026-09-01"
         }
       ],
-      "fetched_at": "2026-11-19T11:37+08:00",
+      "fetched_at": "2026-12-29T23:07+08:00",
       "error": null,
       "seen": [
+        "https://www.imi.ncku.edu.tw/zh-hant/news/393",
         "https://www.imi.ncku.edu.tw/zh-hant/news/392",
         "https://www.imi.ncku.edu.tw/zh-hant/news/391",
         "https://www.imi.ncku.edu.tw/zh-hant/news/390",
@@ -352,6 +353,16 @@
       "home": "https://imst.nsysu.edu.tw/",
       "list": "https://imst.nsysu.edu.tw/p/403-1333-11-1.php?Lang=zh-tw",
       "items": [
+        {
+          "title": "【公告】115學年度第1學期畢業生辦理離校手續及領取學位證書注意事項",
+          "url": "https://imst.nsysu.edu.tw/p/406-1333-388612,r11.php?Lang=zh-tw",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "【公告】115學年度第2學期碩士班（含在職專班）研究生逕修讀博士學位申請相關事宜",
+          "url": "https://imst.nsysu.edu.tw/p/406-1333-388611,r11.php?Lang=zh-tw",
+          "date": "2026-12-29"
+        },
         {
           "title": "【公告】116學年度《碩士班考試入學》開始報名",
           "url": "https://imst.nsysu.edu.tw/p/406-1333-387588,r11.php?Lang=zh-tw",
@@ -381,21 +392,13 @@
           "title": "【公告】116學年度甄試入學面試注意事項與時間表",
           "url": "https://imst.nsysu.edu.tw/static/file/333/1333/img/1754/762891387.pdf",
           "date": "2026-10-23"
-        },
-        {
-          "title": "【重要公告】生物醫學科技學系、生物醫學研究所、醫學科技研究所三單位整併師生說明會會議紀錄及溝通情形相關紀錄(115/09/14)",
-          "url": "https://imst.nsysu.edu.tw/static/file/333/1333/img/914801575.pdf",
-          "date": "2026-10-15"
-        },
-        {
-          "title": "【公告】116年度中山大學醫科所碩士班招生資訊",
-          "url": "https://imst.nsysu.edu.tw/p/406-1333-382580,r11.php?Lang=zh-tw",
-          "date": "2026-09-22"
         }
       ],
-      "fetched_at": "2026-12-08T16:07+08:00",
+      "fetched_at": "2026-12-29T23:07+08:00",
       "error": null,
       "seen": [
+        "https://imst.nsysu.edu.tw/p/406-1333-388612,r11.php?Lang=zh-tw",
+        "https://imst.nsysu.edu.tw/p/406-1333-388611,r11.php?Lang=zh-tw",
         "https://imst.nsysu.edu.tw/p/406-1333-387588,r11.php?Lang=zh-tw",
         "https://imst.nsysu.edu.tw/p/406-1333-387536,r11.php?Lang=zh-tw",
         "https://imst.nsysu.edu.tw/p/406-1333-386890,r11.php?Lang=zh-tw",
@@ -487,6 +490,11 @@
       "list": "https://ece.nycu.edu.tw/latestevent/index.aspx?Parser=9,3,24",
       "items": [
         {
+          "title": "116學年度【電機學院碩士班聯招】甄試招生第六次備取遞補錄取名單",
+          "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2612",
+          "date": "2026-12-29"
+        },
+        {
           "title": "116學年度【電機學院碩士班聯招】甄試招生第五次備取遞補錄取名單",
           "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2609",
           "date": "2026-12-16"
@@ -520,16 +528,12 @@
           "title": "116學年度【電機學院碩士班聯招】甄試招生第三次備取遞補錄取名單",
           "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2593",
           "date": "2026-11-27"
-        },
-        {
-          "title": "116學年度【電機學院碩士班聯招】甄試招生第二次備取遞補錄取名單",
-          "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2590",
-          "date": "2026-11-24"
         }
       ],
-      "fetched_at": "2026-12-16T18:07+08:00",
+      "fetched_at": "2026-12-29T23:07+08:00",
       "error": null,
       "seen": [
+        "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2612",
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2609",
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2608",
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2606",
