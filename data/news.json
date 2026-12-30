@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T17:37+08:00",
+  "updated_at": "2026-12-30T18:37+08:00",
   "schools": [
     {
       "id": "ntu-bime",
@@ -492,7 +492,7 @@
       "list": "https://ece.nycu.edu.tw/latestevent/index.aspx?Parser=9,3,24",
       "items": [
         {
-          "title": "【電機學院】動手做專題成果發表暨獎學金評選活動－展延公告",
+          "title": "【電機學院】動手做專題成果發表暨獎學金評選活動－歡迎踴躍組隊參加",
           "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2613",
           "date": "2026-12-30"
         },
@@ -532,7 +532,7 @@
           "date": "2026-12-08"
         }
       ],
-      "fetched_at": "2026-12-30T16:37+08:00",
+      "fetched_at": "2026-12-30T18:37+08:00",
       "error": null,
       "seen": [
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2613",
