@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T23:07+08:00",
+  "updated_at": "2026-12-30T12:37+08:00",
   "schools": [
     {
       "id": "ntu-bime",
@@ -193,6 +193,11 @@
       "list": "https://bmes.site.nthu.edu.tw/p/403-1360-11-1.php?Lang=zh-tw",
       "items": [
         {
+          "title": "【活動】醫環系醫工營隊活動通知／BMES Biomedical Engineering Camp – Activity Notice",
+          "url": "https://bmes.site.nthu.edu.tw/p/406-1360-321773,r11.php?Lang=zh-tw",
+          "date": null
+        },
+        {
           "title": "【環安衛】嚴禁館舍內騎行腳踏車、滑板車(含電動滑板車)及電動輔助自行車，並請遵守公共空間停放及用電安全規定。",
           "url": "https://bmes.site.nthu.edu.tw/p/406-1360-321624,r11.php?Lang=zh-tw",
           "date": null
@@ -226,16 +231,12 @@
           "title": "【通知/Notice】116學年度上學期(2027秋)赴陸港澳交換開放申請，系截止日:2027/01/13(三)",
           "url": "https://bmes.site.nthu.edu.tw/p/406-1360-320295,r11.php?Lang=zh-tw",
           "date": null
-        },
-        {
-          "title": "【招生】116學年入學碩士班「醫環系研究生聯合實驗室說明會」影片連結｜115.11.23公告",
-          "url": "https://bmes.site.nthu.edu.tw/p/406-1360-318815,r11.php?Lang=zh-tw",
-          "date": null
         }
       ],
-      "fetched_at": "2026-12-29T23:07+08:00",
+      "fetched_at": "2026-12-30T12:37+08:00",
       "error": null,
       "seen": [
+        "https://bmes.site.nthu.edu.tw/p/406-1360-321773,r11.php?Lang=zh-tw",
         "https://bmes.site.nthu.edu.tw/p/406-1360-321624,r11.php?Lang=zh-tw",
         "https://bmes.site.nthu.edu.tw/p/406-1360-321507,r11.php?Lang=zh-tw",
         "https://bmes.site.nthu.edu.tw/p/406-1360-321482,r11.php?Lang=zh-tw",
