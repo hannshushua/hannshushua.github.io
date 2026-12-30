@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T16:37+08:00",
+  "updated_at": "2026-12-30T17:37+08:00",
   "schools": [
     {
       "id": "ntu-bime",
@@ -193,6 +193,11 @@
       "list": "https://bmes.site.nthu.edu.tw/p/403-1360-11-1.php?Lang=zh-tw",
       "items": [
         {
+          "title": "【公告】115學年度第二學期研究所新生學分抵免(116/01/18-116/02/17)",
+          "url": "https://bmes.site.nthu.edu.tw/p/406-1360-321816,r11.php?Lang=zh-tw",
+          "date": null
+        },
+        {
           "title": "【活動】醫環系醫工營隊活動通知／BMES Biomedical Engineering Camp – Activity Notice",
           "url": "https://bmes.site.nthu.edu.tw/p/406-1360-321773,r11.php?Lang=zh-tw",
           "date": null
@@ -226,16 +231,12 @@
           "title": "2026/12/16(三)｜ 醫環系博士候選人邱凱雯公開演講，主題：Wireless Electromagnetic Generation of miRNA Sponges and Nerve Stimulation by an Adaptable Electrical Scaffold for Repair of Traumatic Brain Injury",
           "url": "https://bmes.site.nthu.edu.tw/p/406-1360-320590,r11.php?Lang=zh-tw",
           "date": null
-        },
-        {
-          "title": "【通知/Notice】116學年度上學期(2027秋)赴陸港澳交換開放申請，系截止日:2027/01/13(三)",
-          "url": "https://bmes.site.nthu.edu.tw/p/406-1360-320295,r11.php?Lang=zh-tw",
-          "date": null
         }
       ],
-      "fetched_at": "2026-12-30T12:37+08:00",
+      "fetched_at": "2026-12-30T17:37+08:00",
       "error": null,
       "seen": [
+        "https://bmes.site.nthu.edu.tw/p/406-1360-321816,r11.php?Lang=zh-tw",
         "https://bmes.site.nthu.edu.tw/p/406-1360-321773,r11.php?Lang=zh-tw",
         "https://bmes.site.nthu.edu.tw/p/406-1360-321624,r11.php?Lang=zh-tw",
         "https://bmes.site.nthu.edu.tw/p/406-1360-321507,r11.php?Lang=zh-tw",
