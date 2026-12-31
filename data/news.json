@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:07+08:00",
+  "updated_at": "2026-12-31T16:37+08:00",
   "schools": [
     {
       "id": "ntu-bime",
@@ -291,6 +291,11 @@
       "list": "https://www.imi.ncku.edu.tw/zh-hant/news/",
       "items": [
         {
+          "title": "116學年度醫學資訊研究所碩士入學考試面試時間表及注意事項",
+          "url": "https://www.imi.ncku.edu.tw/zh-hant/news/394",
+          "date": "2026-12-31"
+        },
+        {
           "title": "116學年度醫資所_人工智慧學程碩士班考試第一階段審查結果(成績特優免面試&面試名單)",
           "url": "https://www.imi.ncku.edu.tw/zh-hant/news/393",
           "date": "2026-12-29"
@@ -316,11 +321,6 @@
           "date": "2026-10-27"
         },
         {
-          "title": "116學年度資訊系所(含資訊所、醫資所、人工智慧學程)碩博士班甄試第一階段錄取名單",
-          "url": "https://www.imi.ncku.edu.tw/zh-hant/news/388",
-          "date": "2026-10-27"
-        },
-        {
           "title": "115學年度醫學資訊研究所新生須知",
           "url": "https://www.imi.ncku.edu.tw/zh-hant/news/386",
           "date": "2026-09-02"
@@ -331,9 +331,10 @@
           "date": "2026-09-01"
         }
       ],
-      "fetched_at": "2026-12-29T23:07+08:00",
+      "fetched_at": "2026-12-31T16:37+08:00",
       "error": null,
       "seen": [
+        "https://www.imi.ncku.edu.tw/zh-hant/news/394",
         "https://www.imi.ncku.edu.tw/zh-hant/news/393",
         "https://www.imi.ncku.edu.tw/zh-hant/news/392",
         "https://www.imi.ncku.edu.tw/zh-hant/news/391",
