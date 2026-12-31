@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T10:37+08:00",
+  "updated_at": "2026-12-31T13:07+08:00",
   "schools": [
     {
       "id": "ntu-bime",
@@ -426,6 +426,11 @@
       "list": "https://cs.ccu.edu.tw/p/403-1094-547-1.php?Lang=zh-tw",
       "items": [
         {
+          "title": "116學年度碩士班甄試備取情形三",
+          "url": "https://cs.ccu.edu.tw/p/406-1094-107109,r547.php?Lang=zh-tw",
+          "date": "2026-12-31"
+        },
+        {
           "title": "116學年度碩士班甄試備取情形二",
           "url": "https://cs.ccu.edu.tw/p/406-1094-106799,r547.php?Lang=zh-tw",
           "date": "2026-12-23"
@@ -459,16 +464,12 @@
           "title": "國立中正大學資訊工程學系系友會第九屆理事改選結果",
           "url": "https://cs.ccu.edu.tw/p/450-1094-96614,c0.php?Lang=zh-tw",
           "date": "2026-10-22"
-        },
-        {
-          "title": "台灣美光目前正在招募應屆畢業生及畢業兩年內的校友加入美光",
-          "url": "https://cs.ccu.edu.tw/p/406-1094-94806,r547.php?Lang=zh-tw",
-          "date": "2026-09-14"
         }
       ],
-      "fetched_at": "2026-12-23T17:07+08:00",
+      "fetched_at": "2026-12-31T13:07+08:00",
       "error": null,
       "seen": [
+        "https://cs.ccu.edu.tw/p/406-1094-107109,r547.php?Lang=zh-tw",
         "https://cs.ccu.edu.tw/p/406-1094-106799,r547.php?Lang=zh-tw",
         "https://cs.ccu.edu.tw/p/406-1094-106662,r547.php?Lang=zh-tw",
         "https://cs.ccu.edu.tw/p/406-1094-98997,r547.php?Lang=zh-tw",
