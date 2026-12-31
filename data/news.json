@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T16:37+08:00",
+  "updated_at": "2027-01-01T00:07+08:00",
   "schools": [
     {
       "id": "ntu-bime",
@@ -521,11 +521,6 @@
           "date": "2026-12-15"
         },
         {
-          "title": "中華民國台灣半導體產業協會2027「TSIA半導體獎：博士研究生」推薦名單",
-          "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2606",
-          "date": "2026-12-15"
-        },
-        {
           "title": "【獎學金公告】電機學院「施敏優秀博士生獎學金」,即日起至115.12.30(三)止受理申請!",
           "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2602",
           "date": "2026-12-14"
@@ -534,9 +529,14 @@
           "title": "115學年度國科會／教育部博士生獎學金分發結果",
           "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2598",
           "date": "2026-12-08"
+        },
+        {
+          "title": "116學年度【電機學院碩士班聯招】甄試招生第四次備取遞補錄取名單",
+          "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2597",
+          "date": "2026-12-08"
         }
       ],
-      "fetched_at": "2026-12-31T15:07+08:00",
+      "fetched_at": "2027-01-01T00:07+08:00",
       "error": null,
       "seen": [
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2614",
