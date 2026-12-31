@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T14:37+08:00",
+  "updated_at": "2026-12-31T15:07+08:00",
   "schools": [
     {
       "id": "ntu-bime",
@@ -495,6 +495,11 @@
       "list": "https://ece.nycu.edu.tw/latestevent/index.aspx?Parser=9,3,24",
       "items": [
         {
+          "title": "陽明交通大學半導體工程學系 × TSMC「2027年暑期課程」（開放全國大學跨校選修）",
+          "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2614",
+          "date": "2026-12-31"
+        },
+        {
           "title": "【電機學院】動手做專題成果發表暨獎學金評選活動－歡迎踴躍組隊參加",
           "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2613",
           "date": "2026-12-30"
@@ -528,16 +533,12 @@
           "title": "115學年度國科會／教育部博士生獎學金分發結果",
           "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2598",
           "date": "2026-12-08"
-        },
-        {
-          "title": "116學年度【電機學院碩士班聯招】甄試招生第四次備取遞補錄取名單",
-          "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2597",
-          "date": "2026-12-08"
         }
       ],
-      "fetched_at": "2026-12-30T18:37+08:00",
+      "fetched_at": "2026-12-31T15:07+08:00",
       "error": null,
       "seen": [
+        "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2614",
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2613",
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2612",
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2609",
